@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --gradient-text: linear-gradient(to right, #a78bfa, #ec4899, #f43f5e);
+}
+*,
+.fontRaleway {
+  font-family: "Raleway", sans-serif !important;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: auto;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

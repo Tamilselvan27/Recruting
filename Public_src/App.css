@@ -1,0 +1,26 @@
+#fluent-provider {
+  background: var(--colorTransparentBackground);
+}
+
+#spinner {
+  margin: 100;
+}
+
+/* watermark.css */
+.watermark::before {
+  content: url("./quadralogo.png");
+  position: absolute;
+  top: 40%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 4rem;
+  color: rgba(0, 0, 0, 0.03);
+  transform: rotate(-30deg);
+  white-space: nowrap;
+  z-index: 0;
+  user-select: none;
+  pointer-events: none;
+  font-weight: bold;
+  font-family: sans-serif;
+}
